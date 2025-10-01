@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Maaz Qayyum",
+    "role": "Team Lead",
+    "major": "Computer Science",
+    "photo": "/public/team/maaz.png",
+    "bio": "Leads software & autonomy."
+  },
+  {
+    "name": "Sarah Johnson",
+    "role": "Mechanical Lead",
+    "major": "Mechanical Engineering",
+    "photo": "/public/team/sarah.png",
+    "bio": "Designs frames and mechanisms."
+  }
+]

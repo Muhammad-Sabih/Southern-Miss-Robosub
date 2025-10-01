@@ -1,0 +1,62 @@
+:root{
+  --usm-gold: #FFB81C;
+  --usm-black: #000000;
+  --bg: #ffffff;
+  --muted: #666666;
+}
+
+/* basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,#root{height:100%}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:#111;
+  line-height:1.5;
+}
+
+/* container */
+.container{width:90%;max-width:1100px;margin:0 auto;padding:1rem}
+
+/* navbar */
+.nav{
+  background:var(--usm-black);
+  color:#fff;
+  padding:0.6rem 0;
+}
+.nav .container{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:0.75rem}
+.brand img{height:44px;width:44px;object-fit:contain;border-radius:6px}
+.brand h1{color:var(--usm-gold);font-size:1.1rem;margin:0}
+.links a{color:#fff;text-decoration:none;margin-left:1rem;font-weight:600}
+.links a:hover{opacity:0.85}
+
+/* hero */
+.hero{
+  background: url('/public/hero.svg') center/cover no-repeat;
+  padding:4rem 0;
+  color:#fff;
+  text-align:center;
+}
+.hero .overlay{background:rgba(0,0,0,0.35);padding:2rem}
+.hero h2{font-size:2rem;margin-bottom:0.5rem}
+.metrics{display:flex;gap:1rem;justify-content:center;margin-top:1rem;flex-wrap:wrap}
+.metric{background:rgba(255,255,255,0.08);padding:0.6rem 1rem;border-radius:8px}
+.metric strong{display:block;color:var(--usm-gold);font-size:1.2rem}
+
+/* sections */
+.section{padding:3rem 0}
+.card{background:#fff;padding:1rem;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.member{background:#fff;border-radius:8px;padding:0.8rem;text-align:center;border:1px solid #eee}
+.member img{width:100%;height:160px;object-fit:cover;border-radius:6px;margin-bottom:0.6rem}
+
+/* sponsors */
+.sponsors{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.sponsor{background:#fff;padding:0.6rem;border-radius:6px;border:1px solid #eee;min-width:120px;display:flex;align-items:center;justify-content:center;height:64px}
+
+/* footer */
+footer{background:#070707;color:#ddd;padding:2rem 0;margin-top:2rem}
+footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
